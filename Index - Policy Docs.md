@@ -200,6 +200,7 @@ Index of all raw policy documents in this project.
 | DOC-000183 | [Medical (Professional Performance) Act 1995](Policy%20Docs/DOC-000183.md) | 1995/11/08 | UK Parliament |
 | DOC-000184 | [The General Medical Council (Qualifying Examinations) (University of Nottingham) Order 1975 (S.I. 1975/1044)](Policy%20Docs/DOC-000184.md) | 1975/06/25 | Queen in Council |
 | DOC-000185 | [The General Medical Council (Registration (Fees) (Amendment) Regulations) Order of Council 1976 (S.I. 1976/403)](Policy%20Docs/DOC-000185.md) | 1976/03/12 | Lords of Her Majesty’s Most Honourable Privy Council (Order); General Medical Council (scheduled Regulations) |
+| DOC-000186 | [The General Medical Council (Qualifying Examinations) (University of Southampton) Order 1976 (S.I. 1976/898)](Policy%20Docs/DOC-000186.md) | 1976/06/09 | Queen in Council |
 
 [Policy data extraction workbook](policy-data-extraction.xlsx)
 
@@ -390,3 +391,4 @@ Index of all raw policy documents in this project.
 - DOC-000183. [Medical (Professional Performance) Act 1995 (1995 c. 51), as enacted](https://www.legislation.gov.uk/ukpga/1995/51/enacted); [archived Markdown](Policy%20Docs/DOC-000183.md). Sections 1–3 and the Schedule change GMC performance procedures, voluntary erasure, interim orders, health suspension, professional advice and protection of appointments and general medical services arrangements. Schedule paragraphs 29–30 concern Scotland and Northern Ireland.
 - DOC-000184. [S.I. 1975/1044 as made](https://www.legislation.gov.uk/uksi/1975/1044/pdfs/uksi_19751044_en.pdf); [archived Markdown](Policy%20Docs/DOC-000184.md). Articles 2–3 recognised the University of Nottingham’s medical examinations for registration from 25 June 1975 and added the university to the statutory list.
 - DOC-000185. [S.I. 1976/403 as made](https://www.legislation.gov.uk/uksi/1976/403/pdfs/uksi_19760403_en.pdf); [archived Markdown](Policy%20Docs/DOC-000185.md). From 1 May 1976, Schedule reg. 3 revised fee liability on return from the Overseas List, raised the annual retention fee from £5 to £8, extended exemption to lasting mental incapacity and made refusal of restoration pending payment the default.
+- DOC-000186. [S.I. 1976/898 as made](https://www.legislation.gov.uk/uksi/1976/898/pdfs/uksi_19760898_en.pdf); [archived Markdown](Policy%20Docs/DOC-000186.md). Articles 2–3 recognised the University of Southampton’s medical examinations for registration from 9 June 1976 and added the university to the statutory list.
