@@ -218,6 +218,7 @@ Index of all raw policy documents in this project.
 | DOC-000201 | [The General Medical Council (Qualifying Examinations) (University of Leicester) Order 1980 (S.I. 1980/872)](Policy%20Docs/DOC-000201.md) | 1980/06/24 | Queen in Council |
 | DOC-000202 | [The General Medical Council (Legal Assessors) Rules 1980 (S.I. 1980/941)](Policy%20Docs/DOC-000202.md) | 1980/07/01 | Lord Chancellor and, for proceedings in Scotland, Lord Advocate |
 | DOC-000203 | [The Medical Act 1978 (Commencement No. 4) Order 1980 (S.I. 1980/1524)](Policy%20Docs/DOC-000203.md) | 1980/10/13 | Her Majesty in Council |
+| DOC-000204 | [The General Medical Council (Registration (Fees) Regulations) Order of Council 1980 (S.I. 1980/1779)](Policy%20Docs/DOC-000204.md) | 1980/11/21 | Lords of Her Majesty’s Most Honourable Privy Council (Order); General Medical Council (scheduled Regulations) |
 
 [Policy data extraction workbook](policy-data-extraction.xlsx)
 
@@ -426,3 +427,4 @@ Index of all raw policy documents in this project.
 - DOC-000201. [S.I. 1980/872 as made](https://www.legislation.gov.uk/uksi/1980/872/pdfs/uksi_19800872_en.pdf); [archived Markdown](Policy%20Docs/DOC-000201.md). Articles 2–3 recognised the University of Leicester’s Bachelor of Medicine and Bachelor of Surgery examinations as qualifying examinations for UK medical registration from 24 June 1980.
 - DOC-000202. [S.I. 1980/941 as made](https://www.legislation.gov.uk/uksi/1980/941/pdfs/uksi_19800941_en.pdf); [archived Markdown](Policy%20Docs/DOC-000202.md). From 1 August 1980, legal assessors had to attend and advise three GMC committees. The Professional Conduct and Health Committees also had to disclose advice and record reasons for rejecting it.
 - DOC-000203. [S.I. 1980/1524 as made](https://www.legislation.gov.uk/uksi/1980/1524/pdfs/uksi_19801524_en.pdf); [archived Markdown](Policy%20Docs/DOC-000203.md). Article 2 and the Schedule appointed 1 December 1980 for overseas registration reforms and the remaining amendments and repeals. The [Medical Act 1978](https://www.legislation.gov.uk/ukpga/1978/12/pdfs/ukpga_19780012_en.pdf) already accounts for these interventions (DOC-000181, POL-001058–POL-001060).
+- DOC-000204. [S.I. 1980/1779 as made](https://www.legislation.gov.uk/uksi/1980/1779/pdfs/uksi_19801779_en.pdf); [archived Markdown](Policy%20Docs/DOC-000204.md). From 1 January 1981 the GMC introduced scrutiny fees, raised registration and restoration fees and revised retention exemptions. The annual retention fee rose from £10 to £15 on 1 May 1981.
