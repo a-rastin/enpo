@@ -201,6 +201,7 @@ Index of all raw policy documents in this project.
 | DOC-000184 | [The General Medical Council (Qualifying Examinations) (University of Nottingham) Order 1975 (S.I. 1975/1044)](Policy%20Docs/DOC-000184.md) | 1975/06/25 | Queen in Council |
 | DOC-000185 | [The General Medical Council (Registration (Fees) (Amendment) Regulations) Order of Council 1976 (S.I. 1976/403)](Policy%20Docs/DOC-000185.md) | 1976/03/12 | Lords of Her Majesty’s Most Honourable Privy Council (Order); General Medical Council (scheduled Regulations) |
 | DOC-000186 | [The General Medical Council (Qualifying Examinations) (University of Southampton) Order 1976 (S.I. 1976/898)](Policy%20Docs/DOC-000186.md) | 1976/06/09 | Queen in Council |
+| DOC-000187 | [The General Medical Council (Registration Regulations) (Amendment) Order of Council 1977 (S.I. 1977/1266)](Policy%20Docs/DOC-000187.md) | 1977/07/27 | Lords of Her Majesty’s Most Honourable Privy Council (Order); General Medical Council (scheduled Regulations) |
 
 [Policy data extraction workbook](policy-data-extraction.xlsx)
 
@@ -392,3 +393,4 @@ Index of all raw policy documents in this project.
 - DOC-000184. [S.I. 1975/1044 as made](https://www.legislation.gov.uk/uksi/1975/1044/pdfs/uksi_19751044_en.pdf); [archived Markdown](Policy%20Docs/DOC-000184.md). Articles 2–3 recognised the University of Nottingham’s medical examinations for registration from 25 June 1975 and added the university to the statutory list.
 - DOC-000185. [S.I. 1976/403 as made](https://www.legislation.gov.uk/uksi/1976/403/pdfs/uksi_19760403_en.pdf); [archived Markdown](Policy%20Docs/DOC-000185.md). From 1 May 1976, Schedule reg. 3 revised fee liability on return from the Overseas List, raised the annual retention fee from £5 to £8, extended exemption to lasting mental incapacity and made refusal of restoration pending payment the default.
 - DOC-000186. [S.I. 1976/898 as made](https://www.legislation.gov.uk/uksi/1976/898/pdfs/uksi_19760898_en.pdf); [archived Markdown](Policy%20Docs/DOC-000186.md). Articles 2–3 recognised the University of Southampton’s medical examinations for registration from 9 June 1976 and added the university to the statutory list.
+- DOC-000187. [S.I. 1977/1266 as made](https://www.legislation.gov.uk/uksi/1977/1266/pdfs/uksi_19771266_en.pdf); [archived Markdown](Policy%20Docs/DOC-000187.md). From 1 August 1977, Schedule reg. 2 extended Overseas List exclusions to all European Communities member states, required an address outside the listed territories and revised Principal List restoration requirements.
